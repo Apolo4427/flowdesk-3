@@ -1,0 +1,61 @@
+# Ignorar todo por defecto
+/*
+!/.gitignore
+!/.nojekyll
+
+# Interfaces HTML
+!/index.html
+!/servicios.html
+!/nueva-solicitud.html
+!/resumen.html
+!/mis-solicitudes.html
+!/detalle-solicitud.html
+!/recursos.html
+
+# Recursos necesarios
+!/assets/
+/assets/*
+
+# Estilos
+!/assets/css/
+/assets/css/*
+!/assets/css/styles.css
+
+# JavaScript
+!/assets/js/
+/assets/js/*
+!/assets/js/app.js
+!/assets/js/main.js
+!/assets/js/store.js
+!/assets/js/video-config.js
+
+# Imagenes
+!/assets/img/
+/assets/img/*
+!/assets/img/detail.svg
+!/assets/img/home.svg
+!/assets/img/list.svg
+!/assets/img/logo.svg
+!/assets/img/new.svg
+!/assets/img/resources.svg
+!/assets/img/review.svg
+!/assets/img/services.svg
+
+# Multimedia opcional
+!/assets/media/
+/assets/media/*
+!/assets/media/sustentacion.mp4
+
+# Agentes e instrucciones privadas
+**/AGENTS.md
+**/CLAUDE.md
+**/GEMINI.md
+**/.codex/
+**/.claude/
+**/.cursor/
+**/.github/
+**/.agents/
+**/agents/
+**/prompts/
+**/.env
+**/.env.*
