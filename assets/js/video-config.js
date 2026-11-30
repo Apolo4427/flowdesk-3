@@ -1,4 +1,4 @@
 export const videoConfig = {
     type: 'youtube',
-    id: '93u5qFPNUcM'
+    id: 'O0dOMjaLXj0'
 };
